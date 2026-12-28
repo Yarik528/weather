@@ -1,0 +1,23 @@
+# Gradle
+.gradle/
+build/
+
+# IDE
+.idea/
+*.iml
+captures/
+local.properties
+
+# Android / NDK
+.externalNativeBuild/
+.cxx/
+
+# ОС
+.DS_Store
+Thumbs.db
+
+# Артефакты сборки
+*.apk
+*.aab
+*.keystore
+!debug.keystore
