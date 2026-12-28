@@ -70,7 +70,7 @@ private val PartlyCloudyIcon: ImageVector = ImageVector.Builder(
                 curveTo(9.11f, 4f, 6.6f, 5.64f, 5.53f, 8.06f)
                 curveTo(2.34f, 8.36f, 0f, 10.91f, 0f, 14f)
                 curveToRelative(0f, 3.87f, 3.13f, 7f, 7f, 7f)
-                horizontalToRelative(13f)
+                lineTo(20f, 21f)
                 curveToRelative(2.76f, 0f, 5f, -2.24f, 5f, -5f)
                 curveToRelative(0f, -2.64f, -1.85f, -4.88f, -4.28f, -5.35f)
                 close()
