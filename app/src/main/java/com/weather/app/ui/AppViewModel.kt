@@ -2,7 +2,7 @@ package com.weather.app.ui
 
 import android.app.Application
 import android.content.Context
-import androidx.lifecycle.ViewModel
+import androidx.lifecycle.AndroidViewModel
 import androidx.lifecycle.viewModelScope
 import com.weather.app.data.WeatherRepository
 import com.weather.app.data.api.RetrofitClient
@@ -13,7 +13,7 @@ import kotlinx.coroutines.flow.StateFlow
 import kotlinx.coroutines.flow.asStateFlow
 import kotlinx.coroutines.launch
 
-class AppViewModel(application: Application) : ViewModel() {
+class AppViewModel(application: Application) : AndroidViewModel(application) {
 
     private val repository = WeatherRepository(RetrofitClient.geoApi, RetrofitClient.forecastApi)
     private val prefs = application.getSharedPreferences(PREFS_NAME, Context.MODE_PRIVATE)
