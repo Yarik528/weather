@@ -39,6 +39,11 @@ Android-приложение погоды на **Kotlin + Jetpack Compose** с *
 
 APK появится в `app/build/outputs/apk/debug/`.
 
+> **Важно для Termux:** запускайте сборку только через `./gradlew` (wrapper Gradle 8.2).
+> Системный `gradle` из пакета Termux имеет версию 9.x и несовместим с AGP 8.2 —
+> будет ошибка «Cannot mutate the dependencies of configuration ...».
+> Если `./gradlew` не запускается, сделайте `chmod +x gradlew`.
+
 ## Структура проекта
 
 ```
