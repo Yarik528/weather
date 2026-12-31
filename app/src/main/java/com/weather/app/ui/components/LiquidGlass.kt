@@ -219,7 +219,9 @@ fun LiquidGlassCard(
                 modifier = Modifier
                     .matchParentSize()
                     .graphicsLayer { renderEffect = blurEffect }
-                    .drawBehind { backdrop.draw(position.value) }
+                    // draw — это DrawScope.(Offset) -> Unit: при вызове через точку
+                    // неявный DrawScope не подставляется, поэтому явный invoke(this, ...)
+                    .drawBehind { backdrop.draw.invoke(this, position.value) }
             )
         }
         Spacer(
